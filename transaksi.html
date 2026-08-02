@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transaksi — Dev Musical</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">DM</span>
+      <span>Dev Musical<br><small>Music Store</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="katalog.html">Katalog</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="burger" aria-label="Buka menu">&#9776;</button>
+      <a href="transaksi.html" class="cart-btn" aria-label="Keranjang belanja">
+        🛒 Keranjang
+        <span class="cart-badge" data-cart-count>0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow">Keranjang Belanja</span>
+    <h1>Transaksi Anda</h1>
+    <p>Periksa kembali instrumen pilihanmu, atur jumlah, lalu selesaikan pesanan.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container cart-layout">
+
+    <div>
+      <div id="cartTableWrap">
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>Produk</th>
+              <th>Harga</th>
+              <th>Jumlah</th>
+              <th>Subtotal</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="cartBody">
+            <!-- Diisi otomatis oleh js/transaksi.js -->
+          </tbody>
+        </table>
+      </div>
+
+      <div class="empty-cart" id="emptyCart" style="display:none;">
+        <div class="icon">🛒</div>
+        <h3>Keranjang Anda masih kosong</h3>
+        <p>Yuk jelajahi katalog dan temukan instrumen favoritmu.</p>
+        <a href="katalog.html" class="btn btn-primary" style="margin-top:18px;">Lihat Katalog</a>
+      </div>
+    </div>
+
+    <aside class="summary-card">
+      <h3>Ringkasan Belanja</h3>
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="sumSubtotal">Rp 0</span>
+      </div>
+      <div class="summary-row">
+        <span>Ongkos Kirim</span>
+        <span id="sumOngkir">Rp 0</span>
+      </div>
+      <div class="summary-row total">
+        <span>Total</span>
+        <span id="sumTotal">Rp 0</span>
+      </div>
+      <button class="btn btn-primary" id="checkoutBtn" onclick="handleCheckout()">Selesaikan Pesanan</button>
+      <p class="summary-note">Simulasi checkout — belum terhubung ke pembayaran sungguhan.</p>
+    </aside>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-bottom">
+    <span>© 2026 Dev Musical. Seluruh hak cipta dilindungi.</span>
+    <span>Dibuat dengan kecintaan pada musik.</span>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/transaksi.js"></script>
+</body>
+</html>

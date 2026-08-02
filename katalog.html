@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katalog — Dev Musical</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">DM</span>
+      <span>Dev Musical<br><small>Music Store</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="katalog.html" class="active">Katalog</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="burger" aria-label="Buka menu">&#9776;</button>
+      <a href="transaksi.html" class="cart-btn" aria-label="Keranjang belanja">
+        🛒 Keranjang
+        <span class="cart-badge" data-cart-count>0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow">Katalog Produk</span>
+    <h1>Koleksi Instrumen Dev Musical</h1>
+    <p>Sembilan pilihan andalan dari showroom kami. Klik "Detail" untuk melihat deskripsi lengkap sebelum menambahkan ke keranjang.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="katalog-toolbar">
+      <div class="search-box">
+        🔍
+        <input type="text" id="searchInput" placeholder="Cari instrumen atau kategori...">
+      </div>
+      <span class="eyebrow" id="resultCount">9 produk</span>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <!-- Produk dirender otomatis oleh js/katalog.js -->
+    </div>
+  </div>
+</section>
+
+<!-- Modal Detail Produk -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-inner-wrap">
+    <div class="modal">
+      <div class="modal-img">
+        <img id="modalImg" src="" alt="">
+      </div>
+      <div class="modal-body">
+        <span class="eyebrow" id="modalCat"></span>
+        <h2 id="modalName"></h2>
+        <span class="modal-price" id="modalPrice"></span>
+        <p class="desc" id="modalDesc"></p>
+        <div class="qty-row">
+          <button onclick="changeModalQty(-1)" aria-label="Kurangi jumlah">−</button>
+          <span id="modalQty">1</span>
+          <button onclick="changeModalQty(1)" aria-label="Tambah jumlah">+</button>
+        </div>
+        <button class="btn btn-primary" onclick="addModalToCart()">Tambah ke Keranjang</button>
+      </div>
+    </div>
+    <button class="btn btn-outline modal-close" onclick="closeModal()" style="color:var(--ink);border-color:var(--line);">Tutup ✕</button>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-bottom">
+    <span>© 2026 Dev Musical. Seluruh hak cipta dilindungi.</span>
+    <span>Dibuat dengan kecintaan pada musik.</span>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/katalog.js"></script>
+</body>
+</html>
